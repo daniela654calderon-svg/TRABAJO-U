@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Completa de Maquillaje</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #ffeef8 0%, #ffe5f1 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .intro {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        }
+
+        .makeup-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .makeup-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .makeup-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+        }
+
+        .makeup-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h3 {
+            color: #c44569;
+            margin-bottom: 0.8rem;
+            font-size: 1.5rem;
+        }
+
+        .card-content p {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        .tips-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-top: 2rem;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        }
+
+        .tips-section h2 {
+            color: #c44569;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-size: 2rem;
+        }
+
+        .tip-item {
+            background: linear-gradient(135deg, #fff5f7 0%, #ffe5ec 100%);
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 10px;
+            border-left: 4px solid #ff6b9d;
+        }
+
+        .tip-item h4 {
+            color: #c44569;
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #666;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: transform 0.2s ease;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>✨ Guía Completa de Maquillaje ✨</h1>
+        <p>Descubre los secretos para un look perfecto</p>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <h2 style="color: #c44569; margin-bottom: 1rem;">Bienvenida al Mundo del Maquillaje</h2>
+            <p>El maquillaje es un arte que nos permite expresar nuestra personalidad y realzar nuestra belleza natural. Ya seas principiante o experta, aquí encontrarás información valiosa sobre diferentes técnicas y estilos de maquillaje.</p>
+        </div>
+
+        <div class="makeup-grid">
+            <div class="makeup-card">
+                <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=500" alt="Maquillaje Natural">
+                <div class="card-content">
+                    <h3>Maquillaje Natural</h3>
+                    <p>Perfecto para el día a día. Realza tu belleza natural con tonos suaves y técnicas sutiles que iluminan tu rostro.</p>
+                    <button class="btn" onclick="alert('El maquillaje natural se enfoca en: base ligera, corrector preciso, rubor suave y labios nude o rosados naturales.')">Ver Técnica</button>
+                </div>
+            </div>
+
+            <div class="makeup-card">
+                <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=500" alt="Maquillaje de Noche">
+                <div class="card-content">
+                    <h3>Maquillaje de Noche</h3>
+                    <p>Ideal para eventos especiales. Ojos ahumados, labios intensos y un acabado glamoroso que te hará brillar.</p>
+                    <button class="btn" onclick="alert('Maquillaje de noche incluye: smokey eyes, iluminador estratégico, labios rojos o oscuros, y fijador de larga duración.')">Ver Técnica</button>
+                </div>
+            </div>
+
+            <div class="makeup-card">
+                <img src="https://images.unsplash.com/photo-1596704017254-9b121068ec31?w=500" alt="Maquillaje de Ojos">
+                <div class="card-content">
+                    <h3>Maquillaje de Ojos</h3>
+                    <p>Los ojos son el centro de atención. Aprende a crear looks desde naturales hasta dramáticos con sombras y delineadores.</p>
+                    <button class="btn" onclick="alert('Técnicas para ojos: cut crease, halo eye, smokey eye, y delineado perfecto. Usa primer para mayor duración.')">Ver Técnica</button>
+                </div>
+            </div>
+
+            <div class="makeup-card">
+                <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=500" alt="Maquillaje de Labios">
+                <div class="card-content">
+                    <h3>Maquillaje de Labios</h3>
+                    <p>Desde nude hasta rojos vibrantes. El color perfecto puede transformar completamente tu look.</p>
+                    <button class="btn" onclick="alert('Tips para labios: exfolia primero, usa delineador de labios, aplica el color desde el centro hacia afuera.')">Ver Técnica</button>
+                </div>
+            </div>
+
+            <div class="makeup-card">
+                <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=500" alt="Contouring">
+                <div class="card-content">
+                    <h3>Contouring</h3>
+                    <p>Define y esculpe tus rasgos faciales. El arte de crear dimensión y estructura en tu rostro.</p>
+                    <button class="btn" onclick="alert('Contouring básico: oscurece pómulos, mandíbula y sienes. Ilumina el centro de la frente, nariz y mentón.')">Ver Técnica</button>
+                </div>
+            </div>
+
+            <div class="makeup-card">
+                <img src="https://images.unsplash.com/photo-1631730486572-226d1f595b68?w=500" alt="Maquillaje Artístico">
+                <div class="card-content">
+                    <h3>Maquillaje Artístico</h3>
+                    <p>Expresa tu creatividad sin límites. Colores vibrantes y diseños únicos para looks impactantes.</p>
+                    <button class="btn" onclick="alert('El maquillaje artístico es pura creatividad: usa colores vibrantes, glitter, y no tengas miedo de experimentar.')">Ver Técnica</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="tips-section">
+            <h2>🌟 Consejos Esenciales de Maquillaje 🌟</h2>
+            
+            <div class="tip-item">
+                <h4>1. Preparación de la Piel</h4>
+                <p>Limpia, tonifica e hidrata tu piel antes de aplicar maquillaje. Una buena base es esencial para un acabado perfecto.</p>
+            </div>
+
+            <div class="tip-item">
+                <h4>2. Elige el Tono Correcto</h4>
+                <p>Prueba la base en tu mandíbula para encontrar el tono perfecto. Debe desaparecer completamente en tu piel.</p>
+            </div>
+
+            <div class="tip-item">
+                <h4>3. Invierte en Brochas de Calidad</h4>
+                <p>Las brochas adecuadas hacen toda la diferencia. Límpialas regularmente para mantenerlas en buen estado.</p>
+            </div>
+
+            <div class="tip-item">
+                <h4>4. Menos es Más</h4>
+                <p>Comienza con poca cantidad y ve añadiendo gradualmente. Es más fácil agregar que quitar producto.</p>
+            </div>
+
+            <div class="tip-item">
+                <h4>5. Sella tu Maquillaje</h4>
+                <p>Usa un spray fijador para que tu maquillaje dure todo el día sin retoques constantes.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="contact-section">
+            <h2 style="color: #c44569; text-align: center; margin-bottom: 1.5rem; font-size: 2rem;">📞 Contáctame</h2>
+            <div class="contact-card">
+                <div class="contact-icon">💄</div>
+                <h3>Daniela Calderón Urrea</h3>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="icon">📱</span>
+                        <a href="tel:3003068660">300 306 8660</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon">📧</span>
+                        <a href="mailto:daniela654calderon@gmail.com">daniela654calderon@gmail.com</a>
+                    </div>
+                </div>
+                <p style="margin-top: 1rem; color: #666; font-style: italic;">¿Tienes alguna pregunta sobre maquillaje? ¡Escríbeme!</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>✨ Recuerda: El mejor maquillaje es el que te hace sentir segura y hermosa ✨</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">&copy; 2024 Guía de Maquillaje - Todos los derechos reservados</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.makeup-card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                if (!e.target.classList.contains('btn')) {
+                    this.style.transform = 'scale(1.02)';
+                    setTimeout(() => {
+                        this.style.transform = '';
+                    }, 200);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
